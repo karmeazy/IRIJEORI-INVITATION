@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ff3d27">
+<meta name="description" content="You're invited to the Irijeori Club after party. A day of hobbies, conversations, and a night together.">
+<title>You're Invited — Irijeori Club</title>
+<style>
+/* DESIGN: Change these values to update the entire invitation. */
+:root{--paper:#ff3d27;--ink:#111111;--font:Arial,Helvetica,sans-serif;--max:540px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font);-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration-thickness:1px;text-underline-offset:5px}a:focus-visible{outline:2px solid var(--ink);outline-offset:7px}::selection{background:var(--ink);color:var(--paper)}
+.page{max-width:var(--max);margin:auto;padding:0 26px}.eyebrow{font-size:11px;line-height:1.5;letter-spacing:.14em;text-transform:uppercase;font-weight:600}.hero{min-height:760px;min-height:100svh;display:flex;flex-direction:column;text-align:center;padding:calc(35px + env(safe-area-inset-top)) 0 32px}.brand{margin:0;font-size:15px;font-weight:600;letter-spacing:-.04em}.hero .eyebrow{margin:48px 0 0}.hero-main{margin:auto 0;padding:65px 0 54px}h1{margin:0;font-size:clamp(44px,12vw,66px);line-height:.99;font-weight:500;letter-spacing:-.055em}.cohort{margin:24px 0 0;font-size:12px;letter-spacing:.09em}.date{margin:44px 0 0;font-size:16px;font-weight:500}.hours{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;margin:32px 0;font-size:24px;letter-spacing:-.03em}.hours span:first-child{text-align:left}.hours span:last-child{text-align:right}.hours .to{font-size:13px;letter-spacing:0}.venue{font-size:14px;line-height:1.6;margin:0}.venue small{display:block;font-size:11px;margin-top:6px}.scroll-link{display:inline-block;font-size:11px;letter-spacing:.1em;text-transform:uppercase}.scroll-link span{display:block;font-size:20px;margin-top:12px}
+.intro{text-align:center;font-size:15px;line-height:1.65;max-width:300px;margin:0 auto;padding:68px 0 95px}.section{padding:0 0 68px}.section-heading{text-align:center;margin-bottom:48px}.section-heading h2{font-size:23px;font-weight:500;line-height:1.1;letter-spacing:-.02em;margin:0 0 14px}.section-heading p{font-size:11px;letter-spacing:.08em;margin:0}.event{text-align:center;margin-bottom:37px}.event h3{font-size:18px;font-weight:500;letter-spacing:-.025em;margin:0 0 9px}.event .time{font-size:11px;margin:0 0 12px;letter-spacing:.025em}.event .description{font-size:12px;line-height:1.6;margin:0 auto;max-width:310px}.dinner{padding:15px 0 75px;text-align:center}.dinner h2{font-size:23px;letter-spacing:-.02em;font-weight:500;margin:0}.dinner .hours{font-size:20px;margin:26px 0 18px}.dinner p{font-size:12px;line-height:1.6}.details{text-align:center;padding:20px 0 75px}.details h2{font-size:11px;letter-spacing:.14em;font-weight:600;margin:0 0 30px}.details p{font-size:14px;line-height:1.7;margin:0}.details .pending{font-size:11px;margin-top:18px}.footer{border-top:1px solid var(--ink);padding:23px 0 calc(28px + env(safe-area-inset-bottom));display:flex;justify-content:space-between;align-items:center;font-size:10px;line-height:1.5}.footer strong{font-size:13px;font-weight:600;letter-spacing:-.04em}.footer span{text-align:right}
+@media(min-width:700px){.page{padding:0 40px}.hero{min-height:850px;min-height:100svh}.hero-main{padding:80px 0}h1{font-size:70px}.intro{padding-top:85px}.event{margin-bottom:46px}}
+@media(max-width:350px){.page{padding:0 20px}.hours{font-size:21px}.event h3{font-size:17px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{.hero{min-height:auto;padding-bottom:60px}.hero-main{padding:45px 0}.scroll-link{display:none}body{print-color-adjust:exact;-webkit-print-color-adjust:exact}.event{break-inside:avoid}}
+</style>
+</head>
+<body>
+<main class="page">
+<header class="hero">
+<p class="brand">irijeori club</p>
+<p class="eyebrow">You're invited</p>
+<div class="hero-main">
+<h1>AFTER<br>PARTY</h1>
+<p class="cohort">COHORT 01 · SPRING 2027</p>
+<!-- EDIT: Replace DATE TO BE ANNOUNCED with the confirmed date. -->
+<p class="date">Date to be announced</p>
+<div class="hours" aria-label="From 14:00 to midnight"><span>14:00</span><span class="to">to</span><span>24:00</span></div>
+<!-- EDIT: Replace venue and address once confirmed. -->
+<p class="venue">Irijeori Clubhouse<small>Location to be announced</small></p>
+</div>
+<a class="scroll-link" href="#program">Explore the program<span aria-hidden="true">↓</span></a>
+</header>
+<p class="intro">Bring your stories, your new interests,<br>and whatever you’d like to try next.</p>
+<div id="program">
+<section class="section" aria-labelledby="day-title">
+<header class="section-heading"><h2 id="day-title">DAY</h2><p>14:00–18:00</p></header>
+<article class="event"><h3>irijeori Shelf</h3><p class="time">14:00–18:00 · Ongoing display</p><p class="description">A display of members’ recent creations and interests.</p></article>
+<article class="event"><h3>Giut Giut</h3><p class="time">14:00–15:00 · 60 min</p><p class="description">Short hobby sessions led by fellow members.</p></article>
+<article class="event"><h3>Make &amp; Mingle</h3><p class="time">15:00–17:00 · 120 min</p><p class="description">A shared workspace for personal hobby projects.</p></article>
+<article class="event"><h3>Artist Talk</h3><p class="time">17:00–18:00 · 60 min</p><p class="description">Stories, insights, and a Q&amp;A with a guest artist.</p></article>
+</section>
+<section class="dinner" aria-labelledby="dinner-title"><h2 id="dinner-title">DINNER</h2><div class="hours"><span>18:00</span><span class="to">to</span><span>19:00</span></div><p>A shared meal around the club table.</p></section>
+<section class="section" aria-labelledby="night-title">
+<header class="section-heading"><h2 id="night-title">NIGHT</h2><p>19:00–24:00</p></header>
+<article class="event"><h3>Irijeori Stage</h3><p class="time">19:00–19:30 · 30 min</p><p class="description">Live performances and hobby demonstrations by members.</p></article>
+<article class="event"><h3>Hello, Stranger</h3><p class="time">19:30–20:30 · 60 min</p><p class="description">A blind matching session based on shared interests.</p></article>
+<article class="event"><h3>DJ Party</h3><p class="time">20:30–24:00 · 3 hr 30 min</p><p class="description">Music and dancing with a live DJ.</p></article>
+<article class="event"><h3>Irijeori Table</h3><p class="time">20:30–24:00 · Alongside the DJ Party</p><p class="description">Open tables for conversations around shared interests.</p></article>
+</section>
+</div>
+<section class="details" aria-labelledby="location-title"><h2 id="location-title">MEET US HERE</h2><p>Irijeori Clubhouse</p><p class="pending">The date and address will be announced here.</p></section>
+<footer class="footer"><strong>irijeori club</strong><span>AFTER PARTY<br>COHORT 01</span></footer>
+</main>
+<!-- PUBLISHING: Keep this file named index.html and keep the same GitHub Pages repository URL. Updating its contents does not change the QR destination. No external assets or build step required. -->
+</body>
+</html>
